@@ -1,0 +1,716 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Questrial&family=Satisfy&family=Signika:wght@300..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Lobster&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Questrial&family=Satisfy&family=Signika:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+
+.logo-image {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* Login styling */
+
+
+.login-section {
+    place-items: center;
+
+    .login {
+        text-align: center;
+        padding: 10px;
+        background-color: rgb(169, 152, 152);
+        border-radius: 10px;
+
+        p {
+            font-size: 13px;
+        }
+
+        input {
+            width: 100%;
+            border-radius: 6px;
+            border: 1px solid transparent;
+        }
+
+        button {
+            border: 1px solid transparent;
+            padding: 5px 4px;
+            background-color: rgb(5, 58, 203);
+            border-radius: 10px;
+            color: white;
+        }
+    }
+}
+
+/* ligue styling */
+
+.hero-title {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.hero-subtitle {
+    padding: 0 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+.team-section {
+    padding: 10px 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    justify-content: space-between;
+
+    .team-section-content {
+        text-align: center;
+        border: 1px solid transparent;
+        border-radius: 10px;
+        box-shadow: 1px 1px 4px 2px black;
+        padding: 10px 1px;
+
+        h5 {
+            font-family: "Libertinus Sans", sans-serif;
+        }
+
+        p {
+            font-size: 12px;
+        }
+
+        .info {
+            border: 1px solid transparent;
+            font-size: 12px;
+            padding: 8px 4px;
+            background-color: rgb(5, 58, 203);
+            border-radius: 10px;
+            color: white;
+        }
+
+        .team-logo {
+            .club {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    }
+}
+
+@media (max-width: 1100px) {
+
+    .team-section {
+        padding: 10px 50px;
+    }
+}
+
+@media (max-width: 970px) {
+
+    .team-section {
+        padding: 10px 100px;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+
+    .team-section {
+        padding: 10px 50px;
+    }
+}
+
+@media (max-width: 780px) {
+
+    .team-section {
+        padding: 10px 20px;
+    }
+
+    .hero-title {
+        font-size: 40px;
+        font-weight: bold;
+    }
+
+    .hero-subtitle {
+        font-weight: 500;
+    }
+}
+
+@media (max-width: 730px) {
+
+    .team-section {
+        padding: 10px 100px;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 680px) {
+
+    .team-section {
+        padding: 10px 70px;
+    }
+}
+
+@media (max-width: 630px) {
+
+    .team-section {
+        padding: 10px 40px;
+    }
+}
+
+@media (max-width: 580px) {
+
+    .team-section {
+        padding: 10px 20px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .team-section {
+        padding: 10px 100px;
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 460px) {
+
+    .team-section {
+        padding: 10px 60px;
+    }
+}
+
+@media (max-width: 390px) {
+
+    .team-section {
+        padding: 10px 20px;
+    }
+}
+
+
+/* about_team styling */
+.club-section {
+    padding: 10px 100px;
+    display: flex;
+    gap: 20px;
+    padding-bottom: 30px;
+
+    .logo-club img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .about-club {
+        flex: 1;
+
+        p {
+            max-width: 700px;
+            line-height: 1.6;
+            margin-bottom: 1em;
+            text-align: justify;
+            word-break: break-word;
+        }
+
+    }
+}
+
+@media (max-width: 800px) {
+
+    .club-section {
+        padding: 10px 50px;
+        flex-direction: row-reverse;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .club-section {
+        padding: 10px 20px;
+    }
+}
+
+@media (max-width: 570px) {
+
+    .club-section {
+        flex-direction: column-reverse;
+        place-items: center;
+    }
+}
+
+
+/* Match styling */
+
+.match-section {
+    padding: 0 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+
+    .match-section-info {
+        padding-top: 10px;
+        border: 1px solid rgb(44, 43, 43);
+        border-radius: 10px;
+        text-align: center;
+
+        .match-section-content {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        align-content: center;
+
+        .match-equipe {
+            display: flex;
+            gap: 5px;
+
+            .equipe-logo {
+                .equipe {
+                    width: 30px;
+                    height: 30px;
+                }
+            }
+
+            .equipe-name {
+                text-align: center;
+                align-content: center;
+                
+                h6 {
+                    font-size: 13px;
+                }
+            }
+        }
+    }
+    }
+}
+
+@media (max-width: 1250px) {
+
+    .match-section {
+        padding: 0 50px;
+    }
+}
+
+@media (max-width: 1140px) {
+
+    .match-section {
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 1080px) {
+
+    .match-section {
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 1050px) {
+
+    .match-section {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .match-section {
+        padding: 0 100px;
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .match-section {
+        padding: 0 50px;
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 460px) {
+
+    .match-section {
+        padding: 0 10px;
+        grid-template-columns: 1fr;
+    }
+}
+
+/* teams styling */
+
+/* index team */
+
+.link-create-team {
+    text-align: center;
+}
+
+.teams-section {
+    padding: 20px 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+
+    .teams-section-content {
+        display: flex;
+        gap: 30px;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid rgb(25, 24, 24);
+
+        .team-logo {
+            width: 100px;
+            height: 100px;
+
+            img {
+                border-radius: 10px;
+                width: 100px;
+                height: 100px;
+            }
+        }
+
+        .team-detail {
+            text-align: center;
+            align-content: center;
+
+            .button-detail, .button-edit {
+                font-size: 12px;
+                text-decoration: none;
+                padding: 2px;
+                border: 1px solid transparent;
+                border-radius: 2px;
+                color: white;
+            }
+            .button-detail {
+                background-color: rgb(1, 104, 1);
+            }
+
+            .button-edit {
+                background-color: rgb(248, 195, 2);
+            }
+
+            button {
+                font-size: 12px;
+                border: 1px solid transparent;
+                padding: 2px;
+                border-radius: 2px;
+                background-color: rgb(248, 31, 31);
+                color: white;
+            }
+        }
+
+        .team-info {
+            align-content: center;
+            font-size: 12px;
+        }
+    }
+}
+
+@media (max-width: 1020px) {
+
+    .teams-section {
+        padding: 20px 50px;
+    }
+}
+
+@media (max-width: 890px) {
+
+    .teams-section {
+        padding: 20px 100px;
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .teams-section {
+        padding: 20px 50px;
+    }
+}
+
+@media (max-width: 590px) {
+
+    .teams-section {
+        padding: 20px 20px;
+    }
+}
+
+
+/* create team */
+
+.create-team-section {
+    place-items: center;
+
+    .create-team-section-content {
+        padding: 10px;
+        background-color: rgb(0, 76, 255);
+        color: white;
+        border-radius: 5px;
+        border: 1px solid black;
+
+        button {
+            border: 1px solid rgb(1, 104, 1);
+            background-color: rgb(1, 104, 1);
+            color: white;
+            padding: 2px 5px;
+        }
+    }
+}
+
+
+/* player styling */
+
+/* create player */
+
+.create-player-section {
+    place-items: center;
+
+    .create-player-section-content {
+        padding: 10px;
+        background-color: rgb(0, 76, 255);
+        color: white;
+        border-radius: 5px;
+        border: 1px solid black;
+
+        button {
+            border: 1px solid rgb(1, 104, 1);
+            background-color: rgb(1, 104, 1);
+            color: white;
+            padding: 2px 5px;
+        }
+    }
+}
+
+/* index player */
+
+.link-create-player {
+    text-align: center;
+}
+
+.players-section {
+    padding: 20px 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    place-items: center;
+
+    .players-section-content {
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: space-between;
+        width: 120px;
+        gap: 5px;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid rgb(25, 24, 24);
+
+        .player-photo {
+            width: 100px;
+            height: 100px;
+
+            img {
+                border-radius: 10px;
+                width: 100px;
+                height: 100px;
+            }
+        }
+
+        .player-detail {
+            text-align: center;
+            align-content: center;
+
+            .button-detail, .button-edit {
+                font-size: 12px;
+                text-decoration: none;
+                padding: 2px;
+                border: 1px solid transparent;
+                border-radius: 2px;
+                color: white;
+            }
+            .button-detail {
+                background-color: rgb(1, 104, 1);
+            }
+
+            .button-edit {
+                background-color: rgb(248, 195, 2);
+            }
+
+            button {
+                font-size: 12px;
+                border: 1px solid transparent;
+                padding: 2px;
+                border-radius: 2px;
+                background-color: rgb(248, 31, 31);
+                color: white;
+            }
+        }
+
+        .player-info {
+            text-align: center;
+            font-size: 12px;
+        }
+    }
+}
+
+@media (max-width: 1250px) {
+
+    .players-section {
+        padding: 20px 50px;
+    }
+}
+
+@media (max-width: 1130px) {
+
+    .players-section {
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 1030px) {
+
+    .players-section {
+        padding: 20px 20px;
+    }
+}
+
+@media (max-width: 950px) {
+
+    .players-section {
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 810px) {
+
+    .players-section {
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 680px) {
+
+    .players-section {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .players-section {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .players-section {
+        padding: 20px 50px;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .players-section {
+        padding: 20px 20px;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* show player */
+
+.play-section {
+    padding: 10px 100px;
+    display: flex;
+    gap: 20px;
+    padding-bottom: 30px;
+
+    .photo-play img {
+        width: 200px;
+        height: 200px;
+        border-radius: 5px;
+    }
+
+    .about-play {
+        flex: 1;
+
+        p {
+            max-width: 700px;
+            line-height: 1.6;
+            margin-bottom: 1em;
+            text-align: justify;
+            word-break: break-word;
+        }
+
+    }
+}
+
+@media (max-width: 870px) {
+
+    .play-section {
+        padding: 10px 50px;
+    }    
+}
+
+@media (max-width: 600px) {
+
+    .play-section {
+        padding: 10px 20px;
+    }    
+}
+
+@media (max-width: 520px) {
+
+    .play-section {
+        place-items: center;
+        flex-direction: column-reverse;
+    }    
+}
+
+
+/* competition styling */
+
+.matchs {
+    place-items: center;
+    padding: 5px;
+
+    .table-matchs {
+        max-width: 600px;
+        border: 2px solid black;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 620px) {
+
+    .table-matchs {
+        font-size: 5px;
+    }
+}
+
+/* styling competition create & edit */
+
+
+.create-match-section {
+    place-items: center;
+
+    .create-match-section-content {
+        padding: 10px;
+        background-color: rgb(0, 76, 255);
+        color: white;
+        border-radius: 5px;
+        border: 1px solid black;
+
+        button {
+            border: 1px solid rgb(1, 104, 1);
+            background-color: rgb(1, 104, 1);
+            color: white;
+            padding: 2px 5px;
+        }
+    }
+}
